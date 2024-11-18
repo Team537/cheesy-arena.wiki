@@ -1,1 +1,1 @@
-Welcome to the cheesy-arena wiki!
+Welcome to the Sussex Scrimmage (running Cheesy-Arena) wiki!
