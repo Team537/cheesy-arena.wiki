@@ -13,7 +13,11 @@ Software/database setup:
 10. Update/add passwords away from CC defaults
 
 Field Task List:
-
+1. Request for Charger Robotics Technology Cabinet?
+     * Field Tablet charging and storage (qty:14)
+     * Charger Robotics Laptops charging/storage
+     * Driver Hub Charging and long-term storage
+     * Raspberry-Pi/TV streaming device storage?
 
 Documentation Task List:
 1. Add applicable wikis from official CA.
