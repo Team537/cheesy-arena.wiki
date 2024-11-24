@@ -1,7 +1,7 @@
 This page contains the default IP addresses, usernames, and passwords for all components that travel with the Cheesy Arena road case.
 
 Component|Location|IP Address|Username|Password|LockScreen Code
----|---|---|---|---
+---|---|---|---|---|---
 Field Devices Primary Router|Scoring Table Electronics Cart|10.0.100.1|||
 VH-113 access point|Scoring Table Electronics Cart|10.0.100.2|||
 Field Primary Switch|Scoring Table Electronics Cart|10.0.100.3||1234Five|
