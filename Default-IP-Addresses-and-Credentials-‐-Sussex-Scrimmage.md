@@ -8,7 +8,7 @@ Field Primary Switch|Scoring Table Electronics Cart|10.0.100.3||1234Five
 FMS Computer|Scoring Table Electronics Cart|10.0.100.5|Team 537|Chargers
 Field Devices Extension Router Pits|Pit Admin|10.0.100.6||
 Field Devices Extension Router Caf.|Caf. Menu Display|10.0.100.7||
-~~Reserved for PLC maintenance||10.0.100.39||~~
+~~Reserved for PLC maintenance~~||~~10.0.100.39~~||
 PLC Cabinet|Scoring table cabinet|10.0.100.40||
 Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
 Red Allen-Bradley network switch|Red alliance station cabinet|10.0.100.48||
