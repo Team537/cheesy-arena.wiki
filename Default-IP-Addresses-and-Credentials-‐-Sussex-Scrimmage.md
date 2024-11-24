@@ -2,12 +2,13 @@ This page contains the default IP addresses, usernames, and passwords for all co
 
 Component|Location|IP Address|Username|Password
 ---|---|---|---|---
-Router|Road case|10.0.100.1|ubnt|ubnt
-VH-113 access point|Not provided with Cheesy Arena|10.0.100.2||
-Switch|Road case|10.0.100.3||1234Five
-FMS|Road case|10.0.100.5||
-Admin network access point||10.0.100.6||1234Five
-Reserved for PLC maintenance||10.0.100.39||
+Field Devices Primary Router|Scoring Table Electronics Cart|10.0.100.1||
+VH-113 access point|Scoring Table Electronics Cart|10.0.100.2||
+Field Primary Switch|Scoring Table Electronics Cart|10.0.100.3||1234Five
+FMS Computer|Scoring Table Electronics Cart|10.0.100.5|Team 537|Chargers
+Field Devices Extension Router Pits|Pit Admin|10.0.100.6||
+Field Devices Extension Router Caf.|Caf. Menu Display|10.0.100.7||
+~~Reserved for PLC maintenance||10.0.100.39||~~
 PLC Cabinet|Scoring table cabinet|10.0.100.40||
 Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
 Red Allen-Bradley network switch|Red alliance station cabinet|10.0.100.48||
