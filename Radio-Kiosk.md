@@ -1,0 +1,1 @@
+This is a visual work instruction of how to set up and run the Radio Kiosk as well as manual radio programming.
