@@ -3,9 +3,9 @@ Welcome to the Sussex Scrimmage (running Cheesy-Arena) wiki!
 This first page provides you links to relevant event and setup documentation.
 
 
-[Team 254 Cheesy-Arena WIKI](https://github.com/Team254/cheesy-arena/wiki)
+# [Team 254 Cheesy-Arena WIKI](https://github.com/Team254/cheesy-arena/wiki)
 
-# Event/Device Setup
+## Event/Device Setup
 [Audience Displays](https://github.com/Team537/cheesy-arena/wiki/Audience-Displays-%E2%80%90-General-Raspberry-Pi's)
 
 Field
@@ -28,7 +28,7 @@ Cafeteria
 
 
 
-# Running the Event
+## Running the Event
 [Key‐Roles & Volunteers](https://github.com/Team537/cheesy-arena/wiki/Key%E2%80%90Roles-Volunteers)
 
 [IP Addresses and Credentials ‐ Sussex Scrimmage](https://github.com/Team537/cheesy-arena/wiki/IP-Addresses-and-Credentials-%E2%80%90-Sussex-Scrimmage)
@@ -41,6 +41,7 @@ Starting the Event
 
 
 
-# Cleanup
+## Cleanup
 Field Teardown
+
 Pit Teardown
