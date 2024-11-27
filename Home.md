@@ -39,6 +39,8 @@ Starting the Event
 
 [Match Flow](https://github.com/Team537/cheesy-arena/wiki/Match-Flow)
 
+[Event Music](https://github.com/Team537/cheesy-arena/wiki/Event-Music)
+
 
 
 ## Cleanup
