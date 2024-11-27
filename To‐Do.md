@@ -1,6 +1,6 @@
-2025 Sussex Scrimmage Task List:
+# 2025 Sussex Scrimmage Task List:
 
-Software/database setup:
+## Software/database setup:
 1. Need sponsor slide .png's (one per sponsor, food menu, FRC Nexus Code, silent auction announcement or item list/description slides, etc...
 2. Need Sussex Scrimmage WHITE logo with red gear for black background.
 3. Need awards list (award name, and on day of winning team/person)
@@ -12,7 +12,7 @@ Software/database setup:
 9. Need Sussex Scrimmage branding "favicon" to replace CC throughout
 10. Update/add passwords away from CC defaults
 
-Field Task List:
+## Field Task List:
 1. Request for Charger Robotics Technology Cabinet?
      * Field Tablet charging and storage (qty:14)
      * Charger Robotics Laptops charging/storage
@@ -36,7 +36,7 @@ Field Task List:
 16. Setup an AV computer with OBS studio?
 17. Set up radio programming kiosk
 
-Documentation Task List:
+## Documentation Task List:
 1. Add applicable wikis from official CA.
 2. Update and add network map
 3. Create setup instructions for IPADS
