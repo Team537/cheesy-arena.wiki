@@ -15,20 +15,20 @@ Reserved for Red Managed switch|Red alliance station cabinet|10.0.100.61|[See Pr
 Reserved for Blue Managed Switch|Blue alliance station cabinet|10.0.100.62|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 |||||
 |||||
-Red Alliance DriverStation iPad 1|Red Alliance DS1 facing Caf.|10.0.100.71|Team537|Chargers|5370
-Red Alliance DriverStation iPad 2|Red Alliance DS2 facing Caf.|10.0.100.72|Team537|Chargers|5370
-Red Alliance Driverstation iPad 3|Red Alliance DS3 facing Caf.|10.0.100.73|Team537|Chargers|5370
-Red Alliance Clock iPad 1|Red Alliance Wing Facing Scoring Table Field Reset|10.0.100.74|Team537|Chargers|5370
-Red Alliance Clock iPad 2|Red Alliance DS bias Scoring Table facing Caf.|10.0.100.75|Team537|Chargers|5370
-Red Alliance Clock iPad 3|Red Alliance DS bias primary audience stands facing Caf.|10.0.100.76|Team537|Chargers|5370
-Red Alliance Clock iPad 4|Red Alliance Wing Facing primary audience stands Field Reset|10.0.100.77|Team537|Chargers|5370
-Blue Alliance DriverStation iPad 1|Blue Alliance DS1 Facing Library|10.0.100.81|Team537|Chargers|5370
-Blue Alliance DriverStation iPad 2|Blue Alliance DS2 Facing Library|10.0.100.82|Team537|Chargers|5370
-Blue Alliance DriverStation iPad 3|Blue Alliance DS3 Facing Library|10.0.100.83|Team537|Chargers|5370
-Blue Alliance Clock iPad 1|Red Alliance Wing Facing Scoring Table Field Reset|10.0.100.84|Team537|Chargers|5370
-Blue Alliance Clock iPad 2|Red Alliance DS bias Scoring Table facing Library|10.0.100.85|Team537|Chargers|5370
-Blue Alliance Clock iPad 3|Red Alliance DS bias Primary Audience Stands Facing Library|10.0.100.86|Team537|Chargers|5370
-Blue Alliance Clock iPad 4|Red Alliance Wing Facing primary audience stands Field Reset|10.0.100.87|Team537|Chargers|5370
+Blue Alliance Clock iPad 1|Red Alliance DS1 facing Caf.|10.0.100.71|Team537|Chargers|5370
+Blue Alliance DriverStation iPad 3|Red Alliance DS2 facing Caf.|10.0.100.72|Team537|Chargers|5370
+Blue Alliance Clock iPad 2|Red Alliance DS3 facing Caf.|10.0.100.73|Team537|Chargers|5370
+Blue Alliance DriverStation iPad 2|Red Alliance Wing Facing Scoring Table Field Reset|10.0.100.74|Team537|Chargers|5370
+Blue Alliance Clock iPad 3|Red Alliance DS bias Scoring Table facing Caf.|10.0.100.75|Team537|Chargers|5370
+Blue Alliance DriverStation iPad 1|Red Alliance DS bias primary audience stands facing Caf.|10.0.100.76|Team537|Chargers|5370
+Blue Alliance Clock iPad 4|Red Alliance Wing Facing primary audience stands Field Reset|10.0.100.77|Team537|Chargers|5370
+Red Alliance Clock iPad 1|Blue Alliance DS1 Facing Library|10.0.100.81|Team537|Chargers|5370
+Red Alliance DriverStation iPad 1|Blue Alliance DS2 Facing Library|10.0.100.82|Team537|Chargers|5370
+Red Alliance Clock iPad 2|Blue Alliance DS3 Facing Library|10.0.100.83|Team537|Chargers|5370
+Red Alliance DriverStation iPad 2|Red Alliance Wing Facing Scoring Table Field Reset|10.0.100.84|Team537|Chargers|5370
+Red Alliance Clock iPad 3|Red Alliance DS bias Scoring Table facing Library|10.0.100.85|Team537|Chargers|5370
+Red Alliance Driverstation iPad 3|Red Alliance DS bias Primary Audience Stands Facing Library|10.0.100.86|Team537|Chargers|5370
+Red Alliance Clock iPad 4|Red Alliance Wing Facing primary audience stands Field Reset|10.0.100.87|Team537|Chargers|5370
 |||||
 |||||
 Reserved IP Camera 1|Full Field Centered|10.0.100.92|Team537|Chargers|
