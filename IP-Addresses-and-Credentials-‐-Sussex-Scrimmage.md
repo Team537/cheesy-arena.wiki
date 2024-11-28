@@ -11,6 +11,7 @@ Field Devices Extension Router Caf.|Caf. Menu Display|10.0.100.7|[See Protected 
 Pit Admin Computer|Pit Admin|10.0.100.8|Team537|Chargers|
 Pit Kiosk Computer 1|Pit Admin|10.0.100.9|team537|Chargers|
 Pit Kiosk Computer 2|Pit Admin|10.0.100.10|team537|Chargers|
+FTA tablet-computer|Scoring Table|10.0.100.60|Team537|Chargers|
 Reserved for Red Managed switch|Red alliance station cabinet|10.0.100.61|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 Reserved for Blue Managed Switch|Blue alliance station cabinet|10.0.100.62|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 |||||
