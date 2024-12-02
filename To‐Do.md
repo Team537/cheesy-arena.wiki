@@ -39,7 +39,7 @@
 ## Documentation Task List:
 1. Add applicable wikis from official CA.
 2. Update and add network map
-3. Create setup instructions for IPADS
+3.~~ Create setup instructions for IPADS~~ 
 4. Create setup instructions for RPi's
 5. Create setup instructions for FIELD ELECTRONICS
 6. Create setup instructions for FMS computer
