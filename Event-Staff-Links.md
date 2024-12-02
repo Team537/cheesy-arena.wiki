@@ -55,7 +55,7 @@
 
 [FRC Nexus Announcments](https://frc.nexus/en/event/2025ss/announcements)
 
-[FRC Nexus Pit Que Display](https://frc.nexus/en/event/2025ss/queue)
+[FRC Nexus Pit Que Display](https://frc.nexus/en/event/2025ss/display/queuing)
 
 
 ## 2025 likely unused links:
