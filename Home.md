@@ -33,6 +33,8 @@ Cafeteria
 
 [IP Addresses and Credentials ‐ Sussex Scrimmage](https://github.com/Team537/cheesy-arena/wiki/IP-Addresses-and-Credentials-%E2%80%90-Sussex-Scrimmage)
 
+[CA Links](https://github.com/Team537/cheesy-arena/wiki/CA-Links)
+
 Radio Programming
 
 Starting the Event
