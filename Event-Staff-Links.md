@@ -1,4 +1,4 @@
-# These links will only work if a Cheesy-Arena server is up and running at 10.0.100.5 on the local network to the machine selecting the link
+# These links will only work if a Cheesy-Arena server is up and running at 10.0.100.5 on the local network to the machine selecting the link, or device is connected to the internet for FRC Nexus
 
 ## Public Facing Displays:
 
