@@ -51,6 +51,11 @@
 
 [CA Match Play Main Screen](http://10.0.100.5:8080/match_play)
 
+## Pit Admin:
+
+[FRC Nexus Announcments](https://frc.nexus/en/event/2025ss/announcements)
+
+[FRC Nexus Pit Que Display](https://frc.nexus/en/event/2025ss/queue)
 
 
 ## 2025 likely unused links:
