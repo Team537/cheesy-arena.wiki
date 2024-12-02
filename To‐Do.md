@@ -6,7 +6,9 @@
 3. Need awards list (award name, and on day of winning team/person)
 4. Need updated team list
 5. resize? Sussex Scrimmage logos/images/code to better fit audience/other display banner
+
 6. ~~Modify GO CA code to show Alliance-Station-display-logo after match start for all alliance station displays EXCEPT CLOCK (instead of showing event SCORE)~~ [After configuring all iPads 1&3 alliance displays change to red/blue score. Alliance station display 2 changes to clock. Lets leave it this way as a visible reminder to advance staffing of event to add scoring capabilities!]
+
 7. Modify GO CA code to eliminate/disable Final Score, Bracket, and Alliance Selection radio buttons on match play screen??
 8. Need Sussex Scrimmage "sliding background" to replace blue CC triangle sliding transitional background
 9. Need Sussex Scrimmage branding "favicon" to replace CC throughout
@@ -39,7 +41,9 @@
 ## Documentation Task List:
 1. Add applicable wikis from official CA.
 2. Update and add network map
-3.~~ Create setup instructions for IPADS~~ 
+
+3.~~Create setup instructions for IPADS~~ 
+
 4. Create setup instructions for RPi's
 5. Create setup instructions for FIELD ELECTRONICS
 6. Create setup instructions for FMS computer
