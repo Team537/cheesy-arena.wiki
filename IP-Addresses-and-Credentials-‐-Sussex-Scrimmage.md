@@ -83,3 +83,6 @@ Reserved for VidiU Pro (A/V)|Road case|10.0.100.97|||
 Reserved for ATEM|Road case|10.0.100.99|||
 Reserved for Blue Vault PLC ArmorBlock|Blue Vault|10.0.100.114|||
 Reserved for Red Vault PLC ArmorBlock|Red Vault|10.0.100.120|||
+||||
+Reserved for Red Vault PLC ArmorBlock|Red Vault|10.0.100.125|||
+
