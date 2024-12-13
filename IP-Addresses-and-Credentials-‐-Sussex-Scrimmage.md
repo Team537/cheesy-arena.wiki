@@ -84,5 +84,5 @@ Reserved for ATEM|Road case|10.0.100.99|||
 Reserved for Blue Vault PLC ArmorBlock|Blue Vault|10.0.100.114|||
 Reserved for Red Vault PLC ArmorBlock|Red Vault|10.0.100.120|||
 ||||
-Reserved for Red Vault PLC ArmorBlock|Red Vault|10.0.100.125|||
+Reserved for Justin Knauer|Setup Laptop|10.0.100.125|||
 
