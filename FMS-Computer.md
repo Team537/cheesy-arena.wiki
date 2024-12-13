@@ -36,11 +36,11 @@ This is a visual work instruction on setting up the FMS computer. Currently Chee
 2) Download and install Google Chrome
 3) Download and install GO for windows
 4) Set RJ-45 Ethernet Interface to a STATIC IP of:
-	*IPv4:		10.0.100.5
-	*SUBNET: 	255.255.255.0  or /24  or 24 (dependent on windows OS version and formatting)
-	*Gateway/Router	10.0.100.1
-	*DNS Server:	8.8.8.8
-	*Alternate DNS:	0.0.0.0
+	* IPv4:		10.0.100.5
+	* SUBNET: 	255.255.255.0  or /24  or 24 (dependent on windows OS version and formatting)
+	* Gateway/Router	10.0.100.1
+	* DNS Server:	8.8.8.8
+	* Alternate DNS:	0.0.0.0
 
 5) Click on the CODE button and download the zip from the 537 Cheesy Arena repository
 6) Open your downloads folder and unzip the code to the desktop
