@@ -33,8 +33,8 @@ This is a visual work instruction on setting up the FMS computer. Currently Chee
 ### Software
 
 1) Ensure windows is up-to-date
-2) Download and install Google Chrome
-3) Download and install GO for windows
+2) [Download and install Google Chrome](https://www.google.com/chrome/)
+3) [Download and install GO for windows](https://go.dev/dl/)
 4) Set RJ-45 Ethernet Interface to a STATIC IP of:
 	* IPv4:		10.0.100.5
 	* SUBNET: 	255.255.255.0  or /24  or 24 (dependent on windows OS version and formatting)
@@ -43,6 +43,15 @@ This is a visual work instruction on setting up the FMS computer. Currently Chee
 	* Alternate DNS:	0.0.0.0
 
 5) Click on the CODE button and download the zip from the 537 Cheesy Arena repository
+
+<img src="https://github.com/user-attachments/assets/89d2ba99-5894-49a2-9e06-505ce51eb523" width="480">
+
 6) Open your downloads folder and unzip the code to the desktop
+
+<img src="https://github.com/user-attachments/assets/922c9908-2c15-4e6a-9801-34dfa7c6415f" width="480">
+
 7) Open a terminal (CMD or PowerShell)
+
+<img src="https://github.com/user-attachments/assets/5580ff59-5c43-413c-a9ee-439663fc2db5" width="480">
+
 8) Proceed to setting up Setting Up Cheesy Arena
