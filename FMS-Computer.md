@@ -54,4 +54,4 @@ This is a visual work instruction on setting up the FMS computer. Currently Chee
 
 <img src="https://github.com/user-attachments/assets/5580ff59-5c43-413c-a9ee-439663fc2db5" width="480">
 
-8) Proceed to setting up Setting Up Cheesy Arena
+8) [Proceed to Setting Up Cheesy Arena/Starting The Event](https://github.com/Team537/cheesy-arena/wiki/Starting-the-Event#display-configuration)
