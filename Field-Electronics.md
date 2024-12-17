@@ -25,7 +25,13 @@ This page is a visual work instruction on the set up of Evergreen Field Electron
 5) Route and secure iPad power cables along the field walls to their appropriate powered USB ports/hubs
 6) Ensure each USB power connection is ON, and all iPads are charging
 7) Press the home button on each iPad quickly 3-times to enter Guided Access mode that should lock out the entire or a portion of the screen to prevent inadvertent or malicious tampering with the display during the event
-*If the field is POWERED DOWN OVERNIGHT, you can turn off all iPads and turn them back on in the morning after the FMS laptop and field WIFI are up and running
+
+* iPad screen may look like the picture on the left or the right depending on if the entire screen is restricted, or only a portion of the screen is restricted, respectively.
+
+<img src="https://github.com/user-attachments/assets/6698648c-993f-42bc-97fb-13bd0f6ef30a" width="480">
+<img src="https://github.com/user-attachments/assets/70f8ac97-89cc-45bc-a225-398838a7aacf" width="480">
+
+* If the field is POWERED DOWN OVERNIGHT, you can turn off all iPads and turn them back on in the morning after the FMS laptop and field WIFI are up and running
 
 ### AV Computer
 1) Setup and plug in the AV Computer, monitor, keyboard and mouse on the scores table right of the field electronics cart
