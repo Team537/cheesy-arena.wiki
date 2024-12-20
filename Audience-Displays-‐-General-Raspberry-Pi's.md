@@ -45,7 +45,7 @@ OR
 6) Windows11 PC with Micro SD Card or SD Card port and adapter
 
 
-##Windows Setup:
+## Windows Setup:
 
 1) Follow the installation instructions for Raspberry Pi's; installing FullPage OS. This will include downloading flash writing software on the Windows PC, formatting the standard or Micro SD card, and downloading FULLPAGEOS.
 2) Fully connect the RPi to your keyboard/mouse, monitor/TV, wired network if applicable, and insert and boot the RPi
