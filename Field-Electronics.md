@@ -41,4 +41,6 @@ This page is a visual work instruction on the set up of Evergreen Field Electron
 3) The AV Operator should now be able to chroma key insert any camera feeds into the CA Audience display page and set up an event stream to any prefered video or stream hosting websites (youtube, twitch, etc...)
 
 ### Audience Displays
-1) 
+HHS Cart TV's are being used for various audience displays according the Sussex Scrimmage technology map/layout. The devices are not connecting to the field electronics wireless network, but staying connected to the schools network and performing their respective duties (streaming the live-stream from youtube, displaying a menu from a flash-drive or website, FRC Nexus Queuing webpage, pit announcments webpage, etc...).
+
+Mentors or Advisors with school user accounts will log into these displays with portable keyboards/mouse and bring up the relevant page from [Event Staff Links](https://github.com/Team537/cheesy-arena/wiki/Event-Staff-Links), leaving the display up/active and moving onto the next TV Cart.
