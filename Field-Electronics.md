@@ -11,6 +11,7 @@ This page is a visual work instruction on the set up of Evergreen Field Electron
 5) Open the FMS laptop and turn it ON, as well as log in
 6) Open the CA executable on the desktop or in the cheesy arena folder on the desktop
 *A terminal should open displaying a few lines of code indicating CA is running correctly. If the CA server indicates the IP address is set incorrectly or other errors occur - troubleshoot until CA launches and runs correctly.
+7) Connect phone, hotspot or WAN cable to field electronics WAN or USB 3.0 port and enable tethering if a hotspot or phone sharing internet
 
 ### Alliance Station Displays
 1) Layout iPads on scorers table: blue on blue side, red on red side in the correct order as shown in the Field Electronics Diagram
