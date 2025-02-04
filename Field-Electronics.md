@@ -1,7 +1,7 @@
 This page is a visual work instruction on the set up of Evergreen Field Electronics.
 
 [Network Map](https://app.diagrams.net/#G1QwEpsTScdMGAl0wyWD1wNG3Md08-u_Q_#%7B%22pageId%22%3A%22P1mepGOu_PaK7wOBwYvf%22%7D)
-
+<img src="https://private-user-images.githubusercontent.com/1117878/275292711-c50dad9e-fd4c-4ea8-b553-1dc470b952ca.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mzg2NDU5NjYsIm5iZiI6MTczODY0NTY2NiwicGF0aCI6Ii8xMTE3ODc4LzI3NTI5MjcxMS1jNTBkYWQ5ZS1mZDRjLTRlYTgtYjU1My0xZGM0NzBiOTUyY2EucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MDIwNCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTAyMDRUMDUwNzQ2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YzA1ZWM3YzJlMzAyNTdhNTQ2NGVmZTA3MTcwYWRkOTJlMTBlYjdkMDk4MWFiOTVhMDZlODQ5ZGQ5YTVkNmExMyZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.Gh3L3lYw-D7VmFpZH907I_e_QinUUF-nwi6HLS0Sbg4" width="840">
 ### Field Cart
 1) Roll the field electronics cart down to the field.
 2) Route power to the field and scoring table where the field electronics are located according too xxxxxxx.
