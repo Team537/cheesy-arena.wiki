@@ -1,5 +1,5 @@
 This page contains the default IP addresses, usernames, and passwords for all components that travel with the Cheesy Arena road case.
-Easy Access URL: [https://tinyurl.com/537ip](https://tinyurl.com/537ip)
+Easy Access URL: [https://tinyurl.com/537net](https://tinyurl.com/537net)
 
 Component|Location|IP Address|Username|Password|LockScreen Code
 ---|---|---|---|---|---
