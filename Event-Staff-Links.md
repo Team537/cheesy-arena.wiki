@@ -1,4 +1,5 @@
 # These links will only work if a Cheesy-Arena server is up and running at 10.0.100.5 on the local network to the machine selecting the link, or device is connected to the internet for FRC Nexus
+Easy Access URL: [https://tinyurl.com/537display](https://tinyurl.com/537display)
 
 ## Public Facing Displays:
 
