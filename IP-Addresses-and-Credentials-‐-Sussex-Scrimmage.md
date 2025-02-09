@@ -1,7 +1,7 @@
 This page contains the default IP addresses, usernames, and passwords for all components that travel with the Cheesy Arena road case.
 Easy Access URL: [https://tinyurl.com/537net](https://tinyurl.com/537net)
 
-[2025 Sussex Scrimmage WPA Keys](https://drive.google.com/file/d/1Tn54Xx7ykCwnHVsZznRWA8nsI-gDNiqD/view?usp=drive_link)
+[2025 Sussex Scrimmage WPA Keys](https://drive.google.com/file/d/1Tn54Xx7ykCwnHVsZznRWA8nsI-gDNiqD/view?usp=drive_link) - Protected Access
 
 Component|Location|IP Address|Username|Password|LockScreen Code
 ---|---|---|---|---|---
@@ -9,11 +9,16 @@ Field Devices Primary Router|Scoring Table Electronics Cart|10.0.100.1|[See Prot
 VH-113 access point|Scoring Table Electronics Cart|10.0.100.2|||
 Field Primary Switch|Scoring Table Electronics Cart|10.0.100.3|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 FMS Computer|Scoring Table Electronics Cart|10.0.100.5|Team 537|Chargers|
-Field Devices Extension Router Pits|Pit Admin|10.0.100.6|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
-Field Devices Extension Router Caf.|Caf. Menu Display|10.0.100.7|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
-Pit Admin Computer|Pit Admin|10.0.100.8|Team537|Chargers|
-Pit Kiosk Computer 1|Pit Admin|10.0.100.9|team537|Chargers|
-Pit Kiosk Computer 2|Pit Admin|10.0.100.10|team537|Chargers|
+Field Devices Primary Router Scorers Table|Scorers Table|10.0.100.6?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
+Field Devices Extension Router Main Gym SE|Main Gym SE corner|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
+Field Devices Extension Router Main Gym NW|Main Gym NW Corner|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
+Field Devices Extension Router Aux Gym Hallway|Aux Gym Hallway NW|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
+Field Devices Extension Router Caf.|???|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
+Field Devices Extension Router Pits|Pit Admin Corner?|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
+Pit Admin Computer|Pit Admin|DHCP|Team537|Chargers|
+Pit Kiosk Computer 1|Pit Admin|DHCP if necessary|Team537|Chargers|
+Pit Kiosk Computer 2|Pit Admin|DHCP if necessary|Team537|Chargers|
+Pit Kiosk Computer 3|Pit Admin|DHCP if necessary|Team537|Chargers|
 FTA tablet-computer|Scoring Table|10.0.100.60|Team537|Chargers|
 Reserved for Red Managed switch|Red alliance station cabinet|10.0.100.61|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 Reserved for Blue Managed Switch|Blue alliance station cabinet|10.0.100.62|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
@@ -42,23 +47,24 @@ Reserved IP Camera 4|Blue Scoring Close|10.0.100.95|Team537|Chargers|
 Reserved IP Camera 5|Blue Scoring Far|10.0.100.96|Team537|Chargers|
 Reserved IP Camera 6|Overall|10.0.100.97|Team537|Chargers|
 Reserved AV Computer|Scoring Table|10.0.100.98|Team537|Chargers|
-|||||
-|||||
-Pit Queuing Display|Little Gym Pit Exit to Main Gym Field Entrance|10.0.100.101|team537|Chargers|
-Pit Announcements Display|Pit Admin|10.0.100.102|team537|Chargers|
-Caf. Kitchen TV 1 Display|Caf. Kitchen Nearest Main Gym|10.0.100.103|team537|Chargers|
-Caf. Kitchen TV 2 Display|Caf. Kitchen Nearest Parking Lot|10.0.100.104|team537|Chargers|
-Caf. Menu Display|Caf. South Pillar Facing Food Line|10.0.100.105|team537|Chargers|
-Caf. Audience Display 1|Caf. Southeast windows|10.0.100.106|team537|Chargers|
-Caf. Audience Display 2|Caf. Northeast windows|10.0.100.107|team537|Chargers|
-Caf./Entrance FIRST Loop Display|Caf. Northwest Hall facing Caf.|10.0.100.108|team537|Chargers|
+||||||
+||||||
+||||All Usernames Advisor Log-In if using school technology|All Passwords Advisor Log-In if using school technology|
+Pit Queuing Display/Announcements Display (half screen each) AUX Gym|Little Gym Pit Exit to Main Gym Field Entrance? or Pit Admin/Radio Kiosk aux gym Corner|School Network (internet)|team537|Chargers|
+Pit Queuing Display/Announcements Display (half screen each) Wood Shop|Wood Shop Pits|School Network (internet)|team537|Chargers|
+~~Caf. Kitchen TV 1 Display~~|Caf. Kitchen Nearest Main Gym|10.0.100.103|team537|Chargers|
+~~Caf. Kitchen TV 2 Display~~|Caf. Kitchen Nearest Parking Lot|10.0.100.104|team537|Chargers|
+~~Caf. Menu Display~~ Caf. Audience Display 3 or FRC Video Loop?|Caf. South Pillar Facing Food Line|School Network (internet)|team537|Chargers|
+Caf. Audience Display 1|Caf. Southeast windows|School Network (internet)|team537|Chargers|
+Caf. Audience Display 2|Caf. Northeast windows|School Network (internet)|team537|Chargers|
+[Caf./Entrance FIRST Loop Display1](https://youtu.be/K_PuWjr7qcM) OR [Caf./Entrance FIRST Loop Display2](https://youtu.be/Jd29kzjclV0)|Caf. Northwest Hall facing Caf.|School Network (internet)|team537|Chargers|
 Reserved Caf. Projector|???|10.0.100.109|team537|Chargers|
-Main Gym Audience Display 1|Scoring Table Blue Alliance Facing South Audience|10.0.100.110|team537|Chargers|
-Main Gym Audience Display 2|Blue Alliance North Facing Main Audiance|10.0.100.111|team537|Chargers|
-Main Gym Audience Display 3|Red Alliance North Facing Main Audiance|10.0.100.112|team537|Chargers|
-Main Gym Audience Display 4|Scoring Table Red Alliance Facing South Audience|10.0.100.113|team537|Chargers|
-Main Queuing Display 1|Head of "Subs Line" East Wall Facing Entrance from Pits|10.0.100.114|team537|Chargers|
-Main Queuing Display 2|Red Alliance along Crowd Control Barrier facing Queuing|10.0.100.115|team537|Chargers|
+Main Gym Audience Display 1|Scoring Table Blue Alliance Facing South Audience|DHCP - RESERVED 10.0.100.110|team537|Chargers|
+Main Gym Audience Display 2|Blue Alliance North Facing Main Audiance|DHCP - RESERVED 10.0.100.111|team537|Chargers|
+Main Gym Audience Display 3|Red Alliance North Facing Main Audiance|DHCP - RESERVED 10.0.100.112|team537|Chargers|
+Main Gym Audience Display 4|Scoring Table Red Alliance Facing South Audience|DHCP - RESERVED 10.0.100.113|team537|Chargers|
+Main Queuing Display 1|Head of "Subs Line" East Wall Facing Entrance from Pits|School Network (internet)|team537|Chargers|
+Main Queuing Display 2|Red Alliance along Crowd Control Barrier facing Queuing|School Network (internet)|team537|Chargers|
 |||||
 |||||
 |||||
