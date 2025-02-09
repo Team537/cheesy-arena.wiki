@@ -1,6 +1,8 @@
 This page contains the default IP addresses, usernames, and passwords for all components that travel with the Cheesy Arena road case.
 Easy Access URL: [https://tinyurl.com/537net](https://tinyurl.com/537net)
 
+[2025 Sussex Scrimmage WPA Keys](https://drive.google.com/file/d/1Tn54Xx7ykCwnHVsZznRWA8nsI-gDNiqD/view?usp=drive_link)
+
 Component|Location|IP Address|Username|Password|LockScreen Code
 ---|---|---|---|---|---
 Field Devices Primary Router|Scoring Table Electronics Cart|10.0.100.1|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
