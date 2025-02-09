@@ -52,7 +52,7 @@ Easy Access URL: [https://tinyurl.com/537display](https://tinyurl.com/537display
 
 [CA Match Play Main Screen](http://10.0.100.5:8080/match_play)
 
-## Pit Admin:
+## Pit Admin (will work if display is internet connected):
 
 [FRC Nexus Announcments](https://frc.nexus/en/event/2025ss/announcements)
 
