@@ -10,8 +10,8 @@ VH-113 access point|Scoring Table Electronics Cart|10.0.100.2|||
 Field Primary Switch|Scoring Table Electronics Cart|10.0.100.3|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 FMS Computer|Scoring Table Electronics Cart|10.0.100.5|Team 537|Chargers|
 Field Devices Primary Router Scorers Table|Scorers Table|10.0.100.6?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
-AllianceSwitch-Red||10.0.100.10||
-AllianceSwitch-Red||10.0.100.10||
+AllianceSwitch-Red|Red Alliance|10.0.100.10||
+AllianceSwitch-Blue|Blue Alliance|10.0.100.11||
 Field Devices Extension Router Main Gym SE|Main Gym SE corner|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 Field Devices Extension Router Main Gym NW|Main Gym NW Corner|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
 Field Devices Extension Router Aux Gym Hallway|Aux Gym Hallway NW|?DHCP?|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|[See Protected Tech. Sheet](https://docs.google.com/spreadsheets/d/1DZDFU2Ws99mzH174nVfwzC0HYE6oMZroO1XQtSTwjsU/edit?usp=sharing)|
