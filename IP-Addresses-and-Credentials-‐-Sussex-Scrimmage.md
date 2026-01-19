@@ -97,4 +97,4 @@ Reserved for Red Vault PLC ArmorBlock|Red Vault|10.0.100.120|||
 ||||
 
 ![FMS Switch](https://github.com/user-attachments/assets/fbb5e676-7987-4202-9bdd-5e888489b0b0)
-![Alliance Switches](https://github.com/user-attachments/assets/62742ed3-35db-4e35-9f95-eb04bbae0aa4)
+![Alliance Switches](https://github.com/user-attachments/assets/0bbc9704-7f9c-495e-9ad6-19ab0a6b8179)
